@@ -7,5 +7,5 @@ class Solution:
             ld = n%10
             res = (res*10) + ld
             n = n//10
-        
-        return res == x
+
+        return x==res
