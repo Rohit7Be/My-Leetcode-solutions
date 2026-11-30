@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the DSA and Improve my Problem Solving
 | [1207-unique-number-of-occurrences](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Hash Table
 |  |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the DSA and Improve my Problem Solving
 | [0443-string-compression](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0443-string-compression) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/1768-merge-strings-alternately) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Enumeration
 |  |
 | ------- |
@@ -311,4 +313,8 @@ A collection of LeetCode questions to ace the DSA and Improve my Problem Solving
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
