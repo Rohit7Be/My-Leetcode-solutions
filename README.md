@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the DSA and Improve my Problem Solving
 | [0011-container-with-most-water](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the DSA and Improve my Problem Solving
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0268-missing-number) |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the DSA and Improve my Problem Solving
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0994-rotting-oranges](https://github.com/Rohit7Be/My-Leetcode-solutions/tree/master/0994-rotting-oranges) |
 ## Binary Lifting
