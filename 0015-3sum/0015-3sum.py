@@ -1,31 +1,27 @@
 class Solution:
     def threeSum(self, nums: list[int]) -> list[list[int]]:
+        n = len(nums)
         nums.sort()
-        res = []
-        
+        ans = []
 
-        for i in range(len(nums)-2):
-            if i > 0 and nums[i] == nums[i-1]:
+        for i in range(n - 2):
+            if i > 0 and nums[i] == nums[i - 1]:
                 continue
-            left = i+1
-            right = len(nums)-1
 
-            while left < right:
-                total = nums[i] + nums[left] + nums[right]
-
-                if total == 0:
-                    res.append([nums[i], nums[left], nums[right]])
-                    left +=1
-                    right -= 1
-
-                    while left < right and nums[left] == nums[left-1]:
-                        left +=1
-                    while left < right and nums[right] == nums[right+1]:
-                        right -=1
-                
-                elif total < 0:
-                    left +=1
+            j, k = i + 1, n - 1
+            while j < k:
+                total = nums[i] + nums[j] + nums[k]
+                if total < 0:
+                    j += 1
+                elif total > 0:
+                    k -= 1
                 else:
-                    right -=1
+                    ans.append([nums[i], nums[j], nums[k]])
+                    j += 1
+                    k -= 1
+                    while j < k and nums[j] == nums[j - 1]:
+                        j += 1
+                    while j < k and k + 1 < n and nums[k] == nums[k + 1]:
+                        k -= 1
 
-        return res 
+        return ans
